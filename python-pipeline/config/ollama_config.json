@@ -1,0 +1,27 @@
+{
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "model": "mistral:7b",
+    "timeout": 120,
+    "temperature": 0.7,
+    "max_tokens": 2000
+  },
+  "agents": {
+    "script_parser": {
+      "system_prompt": "You are a script analysis expert. Break down scripts into scenes with characters, dialogue, and actions.",
+      "temperature": 0.5
+    },
+    "scene_designer": {
+      "system_prompt": "You are a visual layout designer. Create scene compositions with character positions and props.",
+      "temperature": 0.7
+    },
+    "prompt_generator": {
+      "system_prompt": "You are a creative visual prompt writer. Generate descriptions for stick figures, props, and text overlays.",
+      "temperature": 0.8
+    },
+    "animation_planner": {
+      "system_prompt": "You are an animation choreographer. Plan timing, movements, and transitions for animations.",
+      "temperature": 0.6
+    }
+  }
+}

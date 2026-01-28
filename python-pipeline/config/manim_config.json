@@ -1,0 +1,36 @@
+{
+  "rendering": {
+    "resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "fps": 30,
+    "quality": "medium_quality",
+    "background_color": "#FFFFFF",
+    "preview": false,
+    "save_last_frame": true,
+    "output_format": "mp4"
+  },
+  "scene_defaults": {
+    "camera": {
+      "frame_width": 9,
+      "frame_height": 16
+    },
+    "text": {
+      "font": "Arial",
+      "default_size": 48,
+      "color": "#000000"
+    },
+    "stick_figure": {
+      "head_radius": 0.3,
+      "body_length": 2,
+      "default_color": "#0000FF"
+    }
+  },
+  "animation_defaults": {
+    "fade_duration": 0.5,
+    "write_duration": 1.5,
+    "transform_duration": 1.0,
+    "wait_time": 0.5
+  }
+}

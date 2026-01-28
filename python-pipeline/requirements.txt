@@ -1,0 +1,19 @@
+# Core Pipeline Dependencies
+requests==2.31.0          # HTTP client for Ollama API
+pydantic==2.5.0           # Data validation and settings management
+python-dotenv==1.0.0      # Environment variable management
+
+# Manim and Animation
+manim==0.18.0             # Mathematical animation engine
+Pillow==10.1.0            # Image processing library
+numpy==1.26.2             # Numerical computing
+
+# Utilities
+tqdm==4.66.1              # Progress bars for CLI
+loguru==0.7.2             # Advanced logging
+click==8.1.7              # CLI argument parsing
+
+# Optional but recommended
+pytest==7.4.3             # Testing framework
+black==23.12.1            # Code formatting
+flake8==6.1.0             # Code linting

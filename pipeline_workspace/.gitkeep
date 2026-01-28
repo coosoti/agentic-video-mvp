@@ -1,0 +1,24 @@
+# Pipeline Workspace
+
+This directory stores temporary files during video generation.
+
+Each job gets its own subdirectory with the structure:
+```
+[job-id]/
+├── input/
+│   ├── script.txt
+│   └── settings.json
+├── intermediate/
+│   ├── scenes.json
+│   ├── visual_layout.json
+│   ├── prompts.json
+│   └── animation_plan.json
+├── manim_code/
+│   └── scene_*.py
+├── renders/
+│   └── scene_*.mp4
+└── outputs/
+    └── final_video.mp4
+```
+
+Files are automatically cleaned up after 24 hours.
